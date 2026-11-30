@@ -1,0 +1,11 @@
+{
+  "appId": "com.jacarandastudio.journal",
+  "appName": "蓝花楹手帐",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#f6f2ea"
+  }
+}

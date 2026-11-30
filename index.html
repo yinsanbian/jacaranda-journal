@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f2ea" />
+  <meta name="color-scheme" content="light" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="蓝花楹手帐" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="apple-touch-icon" href="/icons/icon-180.png" />
+  <title>蓝花楹手帐 · Jacaranda Journal</title>
+  <meta name="description" content="一本可以自己设计、装订与书写的数字手帐。挑选纸张，贴入心爱的素材，把日子装订成册。" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link crossorigin="anonymous" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Ma+Shan+Zheng&family=Manrope:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/base.css" />
+  <link rel="stylesheet" href="/src/styles/library.css" />
+  <link rel="stylesheet" href="/src/styles/editor.css" />
+  <link rel="stylesheet" href="/src/styles/creator.css" />
+  <link rel="stylesheet" href="/src/styles/overlays.css" />
+  <link rel="stylesheet" href="/src/styles/intro.css" />
+  <link rel="stylesheet" href="/src/styles/start.css" />
+  <link rel="stylesheet" href="/src/styles/platform.css" />
+</head>
+<body>
+  <canvas id="petal-canvas" class="petal-canvas" aria-hidden="true"></canvas>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+
+  <div class="app" id="app">
+    <div class="sidebar-shell" id="sidebar-root"></div>
+    <div class="app-main">
+      <main id="view" class="view" aria-live="polite"></main>
+    </div>
+  </div>
+
+  <div id="overlay-root" class="overlay-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="false"></div>
+
+  <div id="boot" class="boot" role="status" aria-label="正在打开手帐">
+    <div class="boot-mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64" fill="none">
+        <g stroke="currentColor" stroke-width="1.4">
+          <ellipse cx="32" cy="23" rx="8" ry="11.5" fill="currentColor" fill-opacity=".1"/>
+          <ellipse cx="32" cy="23" rx="8" ry="11.5" transform="rotate(72 32 32)" fill="currentColor" fill-opacity=".1"/>
+          <ellipse cx="32" cy="23" rx="8" ry="11.5" transform="rotate(144 32 32)" fill="currentColor" fill-opacity=".1"/>
+          <ellipse cx="32" cy="23" rx="8" ry="11.5" transform="rotate(216 32 32)" fill="currentColor" fill-opacity=".1"/>
+          <ellipse cx="32" cy="23" rx="8" ry="11.5" transform="rotate(288 32 32)" fill="currentColor" fill-opacity=".1"/>
+          <circle cx="32" cy="32" r="2.6" fill="currentColor"/>
+        </g>
+      </svg>
+    </div>
+    <div class="boot-word">蓝花楹手帐</div>
+    <div class="boot-line"><span></span></div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

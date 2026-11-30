@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">蓝花楹手帐</string>
+    <string name="title_activity_main">蓝花楹手帐</string>
+    <string name="package_name">com.jacarandastudio.journal</string>
+    <string name="custom_url_scheme">com.jacarandastudio.journal</string>
+</resources>

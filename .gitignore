@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Builds and generated web output
+dist/
+mobile/www/
+mobile/android/.gradle/
+mobile/android/build/
+mobile/android/app/build/
+mobile/android/app/src/main/assets/public/
+mobile/android/app/src/main/assets/capacitor.config.json
+mobile/android/local.properties
+mobile/android/.idea/
+*.iml
+*.apk
+*.aab
+*.exe
+
+# Desktop packaging output
+desktop/release/
+
+# Local toolchains and environment files
+.toolchains/
+.env
+.env.*
+!.env.example
+*.local
+
+# Qoder Sites binding/recovery entry (contains private cloud identifiers)
+*.qoder.site
+
+# Release binaries and large media
+deliverables/
+demo-video/
+*.mp4
+*.mov
+
+# Internal launch/design notes kept outside the open-source release
+VIDEO-SCRIPT.md
+SFX-PROMPTS.md
+ART-ASSETS.md
+INTRO-ASSETS.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log

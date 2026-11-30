@@ -1,0 +1,61 @@
+{
+  "name": "jacaranda-journal-desktop",
+  "productName": "Jacaranda Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "蓝花楹手帐 desktop shell",
+  "main": "main.cjs",
+  "author": "Jacaranda Studio",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.jacarandastudio.journal",
+    "productName": "Jacaranda Journal",
+    "copyright": "Copyright © 2026 Jacaranda Studio",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.cjs",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "../dist",
+        "to": "dist"
+      },
+      {
+        "from": "build/icon.ico",
+        "to": "icon.ico"
+      }
+    ],
+    "asar": true,
+    "compression": "normal",
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "Jacaranda-Journal-${version}-portable.${ext}",
+      "signAndEditExecutable": false,
+      "verifyUpdateCodeSignature": false
+    },
+    "portable": {
+      "artifactName": "Jacaranda-Journal-${version}-portable.${ext}",
+      "requestExecutionLevel": "user"
+    }
+  }
+}
