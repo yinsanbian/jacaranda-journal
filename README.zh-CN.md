@@ -9,6 +9,7 @@
 <p align="center">
   <a href="README.md">语言入口</a> ·
   <a href="README.en.md">English</a> ·
+  <a href="https://github.com/yinsanbian/jacaranda-journal/releases/latest">下载</a> ·
   <a href="https://jacaranda-journal-ygvbeobkpjx.qoder.zone">在线演示</a> ·
   <a href="#功能">功能</a> ·
   <a href="#快速开始">快速开始</a> ·
@@ -30,6 +31,14 @@ Jacaranda Journal 是一个把屏幕当成纸的浏览器手帐。你可以装�
 - Android 应用（Capacitor）。
 
 > 当前界面以中文为主，说明文档提供中文和英文两个版本。
+
+## 下载
+
+Windows 便携版与 Android debug APK 已放在 [Releases](https://github.com/yinsanbian/jacaranda-journal/releases/latest)：
+
+- Windows 便携版 EXE（未签名，SmartScreen 可能提示）
+- Android debug APK（安装时需允许未知来源）
+- `SHA256SUMS.txt`
 
 ## 截图
 

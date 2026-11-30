@@ -9,6 +9,7 @@
 <p align="center">
   <a href="README.md">All languages</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
+  <a href="https://github.com/yinsanbian/jacaranda-journal/releases/latest">Downloads</a> ·
   <a href="https://jacaranda-journal-ygvbeobkpjx.qoder.zone">Live demo</a> ·
   <a href="#features">Features</a> ·
   <a href="#getting-started">Getting started</a> ·
@@ -28,6 +29,14 @@ The same codebase runs as:
 - a web app / installable PWA,
 - a Windows portable desktop app (Electron),
 - an Android app (Capacitor).
+
+## Downloads
+
+Prebuilt packages are attached to [Releases](https://github.com/yinsanbian/jacaranda-journal/releases/latest):
+
+- Windows portable EXE (unsigned; SmartScreen may warn)
+- Android debug APK (allow unknown sources)
+- `SHA256SUMS.txt`
 
 ## Screenshots
 

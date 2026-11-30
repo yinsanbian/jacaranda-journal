@@ -10,6 +10,7 @@
 <p align="center">
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.en.md">English</a> ·
+  <a href="https://github.com/yinsanbian/jacaranda-journal/releases/latest">下载 / Downloads</a> ·
   <a href="https://jacaranda-journal-ygvbeobkpjx.qoder.zone">Live demo</a>
 </p>
 
@@ -33,6 +34,16 @@ Jacaranda Journal 是一个把屏幕当成纸的浏览器手帐。你可以装�
   PNG / PDF 导出，双页拼接可保留内书脊
 - Web, Windows, and Android；local-first with no account or cloud dependency  
   网页、Windows 与 Android；本地优先，无账号、无云端依赖
+
+## Downloads
+
+Prebuilt packages are attached to [Releases](https://github.com/yinsanbian/jacaranda-journal/releases/latest):
+
+- Windows portable EXE (unsigned)
+- Android debug APK
+- `SHA256SUMS.txt`
+
+Windows 便携版与 Android debug APK 也已放在 Releases 中；Windows 版未签名，Android 版为 debug 签名。
 
 ## Read the full guide
 
